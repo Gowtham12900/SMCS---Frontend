@@ -1,0 +1,1290 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>7 | Singapore Maxi Cabs</title>
+    <link rel="icon" href="images/images-singapore/favicon.ico" type="image/png">
+    <meta content="text/html;charset=utf-8" http-equiv="Content-Type">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta
+        content="Book Singapore Maxi Cabs online instantly! Affordable 6, 7, and 13-seater maxi cab services for airport transfers, city tours, events & group travel. 24/7 reliable, safe, and comfortable rides at the best prices."
+        name="description">
+    <meta
+        content="Maxi Cab Singapore, Singapore Maxi Cabs, Maxi Cab Booking, Airport Transfer Singapore, 7 Seater Taxi Singapore, 13 Seater Maxi Cab, Group Travel Singapore, City Tour Taxi Singapore, Singapore Airport Shuttle"
+        name="keywords">
+    <meta content="SingaporeMaxiCabs" name="author">
+
+    <!-- CSS Files
+    ================================================== -->
+    <link href="css/bootstrap.min.css" rel="stylesheet" type="text/css" id="bootstrap">
+    <link href="css/mdb.min.css" rel="stylesheet" type="text/css" id="mdb">
+    <link href="css/plugins.css" rel="stylesheet" type="text/css">
+    <link href="css/style.css" rel="stylesheet" type="text/css">
+    <link href="css/coloring.css" rel="stylesheet" type="text/css">
+    <link rel="stylesheet" href="css/new.css">
+    <!-- color scheme -->
+    <link id="colors" href="css/colors/scheme-01.css" rel="stylesheet" type="text/css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body onload="initialize()">
+    <div id="wrapper">
+
+        <!-- page preloader begin -->
+        <div id="de-preloader"></div>
+        <!-- page preloader close -->
+
+        <!-- header begin -->
+<header class="fixed-header">
+    <div id="topbar" class="topbar-dark text-light">
+        <div class="container">
+            <div class="topbar-left xs-hide">
+                <div class="topbar-widget">
+                    <div class="topbar-widget"><a href="#"><i class="fa fa-phone" style="color: yellow;"></i>(+65)88006006</a></div>
+                    <div class="topbar-widget"><a href="#"><i class="fa fa-envelope" style="color: yellow;"></i>booking@singaporemaxicabs.com.sg</a></div>
+                    <div class="topbar-widget"><a href="#"><i class="fa fa-clock-o" style="color: yellow;"></i>Mon - Fri 12.00 A.M - 12.00 P.M</a></div>
+                </div>
+            </div>
+
+            <div class="topbar-right">
+                <div class="social-icons">
+                    <a href="#"><i class="fa fa-facebook fa-lg"></i></a>
+                    <a href="#"><i class="fa fa-twitter fa-lg"></i></a>
+                    <a href="#"><i class="fa fa-pinterest fa-lg"></i></a>
+                </div>
+            </div>
+            <div class="clearfix"></div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="row">
+            <div class="col-md-12">
+                <div class="de-flex sm-pt10">
+                    <div class="de-flex-col">
+                        <div class="de-flex-col">
+                            <!-- logo begin -->
+                            <div id="logo">
+                                <a href="index.html">
+                                    <img class="logo-1" src="images/images-singapore/newlogo.jpg" alt=""   style="width: 100px;">
+                                    <img class="logo-2" src="images/images-singapore/newlogo.jpg" alt=""  style="width: 100px; ">
+                                </a>
+                            </div>
+                            <!-- logo close -->
+                        </div>
+                    </div>
+                    <div class="de-flex-col header-col-mid">
+                        <ul id="mainmenu">
+                            <li><a class="menu-item" href="index-2.html">Home</a></li>
+                            <li><a class="menu-item" href="account-dashboard.html">Services</a>
+                                <ul>
+                                    <li><a class="menu-item" href="">6 Seater</a></li>
+                                    <li><a class="menu-item" href="">7 Seater</a></li>
+                                    <li><a class="menu-item" href="">9 Seater</a></li>
+                                    <li><a class="menu-item" href="">13 Seater</a></li>
+                                    <li><a class="menu-item" href="">Wheelchair Maxicabs</a></li>
+                                    <li><a class="menu-item" href="">Executive Minibus</a></li>
+                                </ul>
+                            </li>
+                            <li><a class="menu-item" href="cars-list.html">Booking</a></li>
+                            
+                            <li><a class="menu-item" href="#">Pages</a>
+                                <ul>
+                                    <li><a class="menu-item" href="about.html">About Us</a></li>
+                                    <li><a class="menu-item" href="contact.html">Contact</a></li>
+                                    <li><a class="menu-item" href="login.html">Login</a></li>
+                                    <li><a class="menu-item" href="register.html">Register</a></li>
+                                    <li><a class="menu-item" href="404.html">Page 404</a></li>
+                                </ul>
+                            </li>
+                            <li><a class="menu-item" href="news-grid-no-sidebar.html">News</a></li>
+                        </ul>
+                    </div>
+                    <div class="de-flex-col">
+                        <div class="menu_side_area">
+                            <a href="login.html" class="btn-main">Sign In</a>
+                            <span id="menu-btn"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+
+<style>
+/* Make the header fixed */
+.fixed-header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 9999;
+    background-color:#0B2666 !important; /* Blue background */
+    
+    transition: background-color 0.3s ease;
+}
+
+/* Optional: shadow for fixed effect */
+.fixed-header {
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+/* Adjust top spacing for body content so it doesn't hide under navbar */
+body {
+    padding-top: 140px; /* height of your header + topbar */
+}
+
+/* Menu links color */
+.fixed-header #mainmenu .menu-item {
+    color: #fff !important;
+}
+
+/* Dropdown menu */
+.fixed-header #mainmenu ul {
+    background-color: #2575fc;
+}
+
+.fixed-header #mainmenu ul li a {
+    color: #fff !important;
+}
+
+.fixed-header #mainmenu ul li a:hover {
+    background-color: #1a5ed0 !important;
+}
+</style>
+
+        <!-- header close -->
+        <!-- content begin -->
+        <div class="no-bottom no-top" id="content">
+            <div id="top"></div>
+
+            <!-- section begin -->
+            <!-- section close -->
+
+            <section id="section-hero" aria-label="section" class="no-top" style="background-color:#fdf8f8;">
+                <div class="container">
+                    <div class="row align-items-center">
+
+                        <div class="col-lg-12 mt-5">
+                            <div class="spacer-single sm-hide"></div>
+                            <div id="booking_form_wrap" class="p-4 rounded-2 shadow-soft bg-white">
+
+                                <!-- Car Image Gallery -->
+                                <!-- <div class="car-gallery mb-4">
+          
+            <div class="main-image text-center">
+              <img id="mainCarImage"
+                src="images/images-singapore/7-seater.jpg"
+                class="img-fluid  shadow car-main-img" alt="Car Image">
+            </div>
+<div class="car-thumbs">
+            <div class="thumbnail-images row g-2 mt-3 justify-content-center">
+              <div class="col-4 col-sm-3 col-md-2">
+                <img src="images/images-singapore/7-seater.jpg"
+                  class="thumb img-fluid  w-80 car-thumb" onclick="changeCarImage(this)"
+                  alt="Car Thumbnail">
+              </div>
+              <div class="col-4 col-sm-3 col-md-2">
+                 <img src="images/images-singapore/services/7-1.jpg"
+                  class="thumb img-fluid  w-80 car-thumb" onclick="changeCarImage(this)"
+                  alt="Car Thumbnail">
+              </div>
+              <div class="col-4 col-sm-3 col-md-2">
+                 <img src="images/images-singapore/services/7-2.jpg"
+                  class="thumb img-fluid  w-80 car-thumb" onclick="changeCarImage(this)"
+                  alt="Car Thumbnail">
+              </div>
+              <div class="col-4 col-sm-3 col-md-2">
+                 <img src="images/images-singapore/services/7-3.jpg"
+                  class="thumb img-fluid  w-80 car-thumb" onclick="changeCarImage(this)"
+                  alt="Car Thumbnail">
+              </div>
+              <div class="col-4 col-sm-3 col-md-2">
+                <img src="images/images-singapore/services/7-5.jpg"
+                  class="thumb img-fluid  w-80 car-thumb" onclick="changeCarImage(this)"
+                  alt="Car Thumbnail">
+              </div>
+            </div>
+          </div>
+</div>  -->
+                                <!-- Car Image Carousel (Single Main Image Only) -->
+                                <div id="carCarousel" class="carousel slide carousel-fade mb-4" data-bs-ride="carousel"
+                                    data-bs-interval="3000">
+                                    <div class="carousel-inner">
+
+                                        <div
+                                            class="carousel-item active d-flex justify-content-center align-items-center">
+                                            <img src="images/images-singapore/7-seater.jpg" class="car-main-img shadow"
+                                                alt="7-Seater Taxi">
+                                            <div class="carousel-caption d-none d-md-block">
+                                            </div>
+                                        </div>
+
+                                        <div class="carousel-item d-flex justify-content-center align-items-center">
+                                            <img src="images/images-singapore/services/7-1.jpg"
+                                                class="car-main-img shadow" alt="Luxury Interior">
+                                            <div class="carousel-caption d-none d-md-block">
+                                            </div>
+                                        </div>
+
+                                        <div class="carousel-item d-flex justify-content-center align-items-center">
+                                            <img src="images/images-singapore/services/x-4.jpg"
+                                                class="car-main-img shadow" alt="Safe & Reliable">
+                                            <div class="carousel-caption d-none d-md-block">
+                                            </div>
+                                        </div>
+
+                                    </div>
+
+                                    <button class="carousel-control-prev" type="button" data-bs-target="#carCarousel"
+                                        data-bs-slide="prev">
+                                        <span class="carousel-control-prev-icon"></span>
+                                    </button>
+
+                                    <button class="carousel-control-next" type="button" data-bs-target="#carCarousel"
+                                        data-bs-slide="next">
+                                        <span class="carousel-control-next-icon"></span>
+                                    </button>
+                                </div>
+
+
+                                <!-- CSS -->
+                                <style>
+                                    /* Center carousel images */
+                                    .carousel-item {
+                                        display: flex;
+                                        justify-content: center;
+                                        align-items: center;
+                                    }
+
+                                    .car-main-img {
+                                        max-height: 500px;
+                                        width: 100%;
+                                        /* container width ku adjust */
+                                        max-width: 950px;
+                                        /* max width */
+                                        aspect-ratio: 16 / 9;
+                                        /* fixed ratio */
+                                        object-fit: cover;
+                                        /* crop to fill container */
+                                        border-radius: 12px;
+                                    }
+
+                                    /* Optional: mobile adjustments */
+                                    @media (max-width: 768px) {
+                                        .car-main-img {
+                                            max-width: 100%;
+                                            /* tablet responsive */
+                                        }
+                                    }
+
+                                    @media (max-width: 480px) {
+                                        .car-main-img {
+                                            max-width: 100%;
+                                            /* mobile responsive */
+                                            border-radius: 8px;
+                                        }
+                                    }
+
+
+                                    /* Caption styling */
+                                    .carousel-caption {
+                                        position: absolute;
+                                        bottom: 20px;
+                                        left: 50%;
+                                        transform: translateX(-50%);
+                                        text-align: center;
+                                    }
+
+                                    .maxi-text {
+                                        background-color: #082163;
+                                        color: #ffce00;
+                                        display: inline-block;
+                                        padding: 5px 15px;
+                                        border-radius: 3px;
+                                        font-size: xx-large;
+                                        font-weight: bolder;
+                                    }
+
+                                    @media (max-width: 500px) {
+                                        .maxi-text {
+                                            font-size: large !important;
+                                            /* text size kammi */
+                                            padding: 3px 10px;
+                                            /* horizontal & vertical padding kammi */
+                                        }
+                                    }
+
+                                    /* Carousel buttons */
+                                    .carousel-control-prev,
+                                    .carousel-control-next {
+                                        width: 50px;
+                                        height: 50px;
+                                        background-color: rgba(0, 0, 0, 0.2);
+                                        border-radius: 50%;
+                                        top: 50%;
+                                        transform: translateY(-50%);
+                                    }
+
+                                    .carousel-control-prev:hover,
+                                    .carousel-control-next:hover {
+                                        background-color: rgba(0, 0, 0, 0.4);
+                                    }
+
+                                    /* Make arrow icons light */
+                                    .carousel-control-prev-icon,
+                                    .carousel-control-next-icon {
+                                        filter: invert(1);
+                                    }
+
+                                    /* Remove duplicate arrows if any */
+                                    .carousel-control-prev span::after,
+                                    .carousel-control-next span::after {
+                                        display: none !important;
+                                    }
+                                </style>
+
+
+                                <div style="text-align: center;">
+                                    <h5 class="maxi-text" style="
+      font-size: xx-large; 
+      font-weight: bolder; 
+      display: inline-block;
+      padding: 5px 15px;
+      border-radius: 5px;
+  ">
+  <style>
+    .maxi-text{
+        .split-text-container {
+    display: flex;
+    font-size: 5rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #fff;
+    overflow: hidden;
+}
+
+.text-part {
+    display: inline-block;
+    position: relative;
+    transform: translateX(0);
+    animation-duration: 2s;
+    animation-timing-function: ease-out;
+    animation-fill-mode: forwards;
+}
+
+.text-part.left {
+    transform: translateX(-200%);
+    animation-name: slide-in-left;
+}
+
+.text-part.right {
+    transform: translateX(200%);
+    animation-name: slide-in-right;
+}
+
+@keyframes slide-in-left {
+    0% {
+        transform: translateX(-200%);
+    }
+    100% {
+        transform: translateX(0);
+    }
+}
+
+@keyframes slide-in-right {
+    0% {
+        transform: translateX(200%);
+    }
+    100% {
+        transform: translateX(0);
+    }
+}
+
+    }
+  </style>           
+                    <div class="split-text-container">
+                        <span class="text-part left" style="color: yellow;">SEVEN-</span>
+                        <span class="text-part right" style="color: yellow;">SEATER</span>
+                        </h5>
+                    </div>
+
+                    <br>
+<style>
+    .split-text-container {
+    display: flex;
+    font-size: 5rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    color:yellow;
+    overflow: hidden;
+}
+
+.text-part {
+    display: inline-block;
+    position: relative;
+    transform: translateX(0);
+    animation-duration: 2s;
+    animation-timing-function: ease-out;
+    animation-fill-mode: forwards;
+}
+
+.text-part.left {
+    transform: translateX(-200%);
+    animation-name: slide-in-left;
+}
+
+.text-part.right {
+    transform: translateX(200%);
+    animation-name: slide-in-right;
+}
+
+@keyframes slide-in-left {
+    0% {
+        transform: translateX(-200%);
+    }
+    100% {
+        transform: translateX(0);
+    }
+}
+
+@keyframes slide-in-right {
+    0% {
+        transform: translateX(200%);
+    }
+    100% {
+        transform: translateX(0);
+    }
+}
+
+</style>
+                                <!-- Booking Form -->
+<!-- Booking Form -->
+<style>
+/* Base input/textarea */
+.form-control {
+  position: relative;
+  padding: 14px 12px;
+  font-size: 6px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background: transparent;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Red placeholders initially */
+.form-control::placeholder {
+  color:#082163 !important;
+  opacity: 1;
+  transition: all 0.3s ease;
+}
+
+/* Floating effect on focus/value */
+.form-control:focus::placeholder,
+.form-control:not(:placeholder-shown)::placeholder {
+  transform: translateY(-20px) translateX(6px);
+  font-size: 10px;
+  color: #2575fc !important;
+  font-weight: bolder;
+  opacity: 1;
+  background: #fff;          /* makes it look like sitting on border */
+  padding: 0 6px;
+  border-radius: 4px;
+}
+
+
+</style>
+
+
+
+<form name="contactForm" id="booking_form" class="form-s2 row g-4" method="post" action="reservation.php">
+    <!-- Plans & Pickup Details -->
+<div class="col-lg-6">
+    <h4>🚘 Plans</h4>
+
+    <style>
+        /* Target only the Plan Selection block */
+.mb-3#plan-selection {
+    margin-bottom: -20px !important;
+}
+.img-flag { display: none !important; } 
+    </style>
+  
+    <!-- Plan Selection -->
+    <div class="mb-3"id="plan-selection">
+        <select name="vehicle_type" id="vehicle_type" class="form-control" required>
+            <option value="">-- Choose a Plan --</option>
+            <option value="6-Seater">6-Seater</option>
+            <option value="7-Seater">7-Seater</option>
+            <option value="13-Seater">13-Seater</option>
+        </select>
+    </div>
+
+    <!-- Form Fields -->
+    <div class="row g-4 mt-1">
+        <!-- Pickup Location -->
+        <div class="col-md-6">
+            <h5><i class="bi bi-geo-alt-fill text-primary me-1"></i> Pick Up Location</h5>
+            <input type="text" name="pickup_location" id="pickup_location"
+                class="form-control" placeholder="Enter your pickup location" required>
+        </div>
+
+        <!-- Destination -->
+        <div class="col-md-6">
+            <h5><i class="bi bi-flag-fill text-success me-1"></i> Destination</h5>
+            <input type="text" name="destination" id="destination"
+                class="form-control" placeholder="Enter your destination" required>
+        </div>
+
+        <!-- Pickup Date & Time -->
+        <div class="col-md-6">
+            <h5><i class="bi bi-calendar-event-fill text-danger me-1"></i> Pick Up Date & Time</h5>
+            <input type="datetime-local" name="pickup_datetime" id="pickup_datetime"
+                class="form-control" required>
+        </div>
+
+        <!-- Extra Charge -->
+        <div class="col-md-6">
+            <h5><i class="bi bi-cash-coin text-warning me-1"></i> Extra $5 Charge?</h5>
+            <button type="button" class="btn btn w-100" style="color: white;background-color:#082163;"
+                data-bs-toggle="modal" data-bs-target="#extraChargeModal">
+                Check & Select
+            </button>
+            <input type="hidden" name="extra_charge" id="extra_charge">
+        </div>
+    </div>
+
+    <!-- Extra Charge Modal -->
+    <div class="modal fade" id="extraChargeModal" tabindex="-1"
+        aria-labelledby="extraChargeModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                
+                <!-- Modal Header -->
+                <div class="modal-header">
+                    <h5 class="modal-title" id="extraChargeModalLabel">Extra Charge Information</h5>
+                    <!-- <button type="button" class="btn-close" data-bs-dismiss="modal"
+                        aria-label="Close" style="color: #082163;"></button> -->
+                </div>
+
+                <!-- Modal Body -->
+                <div class="modal-body text-dark">
+                    <p><b>Applicable for pickups from:</b>  
+                    CCK, Bukit Panjang, Bukit Batok, Jurong East, Jurong West, Tengah, Hume, or Hillview.</p>
+                    
+                    <div class="form-check">
+                        <input class="form-check-input extra_radio" type="radio"
+                            name="extra_modal" id="extraYes" value="Yes">
+                        <label class="form-check-label" for="extraYes">Yes</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input extra_radio" type="radio"
+                            name="extra_modal" id="extraNo" value="No">
+                        <label class="form-check-label" for="extraNo">No</label>
+                    </div>
+                </div>
+
+                <!-- Modal Footer -->
+                <div class="modal-footer justify-content-center">
+                    <button type="button" class="btn btn-secondary"
+                        data-bs-dismiss="modal" style="background-color: #082163;">Close</button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Bootstrap Icons (Add this in your <head>) -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+
+   
+    <!-- Customer Details -->
+    <div class="col-lg-6">
+        <h4>Enter Your Details</h4>
+        <div class="row g-4">
+            <div class="col-12">
+                <input type="text" name="name" id="name" class="form-control"
+                    placeholder="Your Name" required>
+            </div>
+            <div class="col-12">
+                <input type="email" name="email" id="email" class="form-control"
+                    placeholder="Your Email" required>
+            </div>
+           <div class="col-12">
+  <div class="input-group">
+    <!-- Native dropdown -->
+   <div class="dropdown">
+  <div class="selected">+65</div>
+  <ul class="options">
+    <li>+91</li>
+    <li>+65</li>
+    <li>+1</li>
+    <li>+44</li>
+    <li>+61</li>
+    <li>+81</li>
+    <li>+86</li>
+    <li>+49</li>
+    <li>+999</li>
+  </ul>
+</div>
+
+<style>
+.dropdown {
+  width: 70px; /* width reduced */
+  font-size: 14px;
+  position: relative;
+  font-family: sans-serif;
+}
+
+.selected {
+  height: 45px;
+  line-height: 50px; /* vertically center text */
+  border: 1px solid #ccc;
+  padding: 0 5px;
+  cursor: pointer;
+  border-radius: 7px;
+  text-align: center; /* horizontally center text */
+}
+
+.options {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  max-height: 120px; /* scroll height */
+  overflow-y: auto;
+  border: 1px solid #ccc;
+  background: #fff;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  z-index: 10;
+}
+
+.options li {
+  height: 30px;
+  line-height: 30px; /* vertically center */
+  text-align: center; /* horizontally center */
+  cursor: pointer;
+}
+
+.options li:hover {
+  background: #eee;
+}
+</style>
+
+<script>
+const selected = document.querySelector('.selected');
+const options = document.querySelector('.options');
+selected.addEventListener('click', ()=> { options.style.display = options.style.display === 'block' ? 'none' : 'block'; });
+options.querySelectorAll('li').forEach(li => li.addEventListener('click', ()=>{
+  selected.textContent = li.textContent;
+  options.style.display = 'none';
+}));
+</script>
+
+
+    <!-- Phone input -->
+     <input type="number" id="phone" name="phone" class="form-control" placeholder="Enter your phone number" pattern="[0-9]{10}" required style="flex: 1; height: 45px;">
+  </div>
+</div>
+
+
+
+
+            <div class="col-12">
+                <input type="text" name="message" id="message" class="form-control"
+                    placeholder="Remarks... Eg: Flight No / No of Passengers / Luggage">
+            </div>
+        </div>
+    </div>
+    
+
+<!-- JS -->
+
+
+
+
+
+    <!-- Add-ons -->
+    <div class="col-lg-6">
+        <div class="accordion secondary">
+            <div class="accordion-section">
+                <div class="accordion-section-title" data-tab="#accordion-1">
+                    <b>Add-Ons</b></div>
+                <div class="accordion-section-content w-100" id="accordion-1">
+                    <div class="d-flex flex-column gap-2">
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox"
+                                id="addon1" name="addons[]" value="Extra Luggage">
+                            <label class="form-check-label text-dark" for="addon1">Extra Luggage</label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox"
+                                id="addon2" name="addons[]" value="Child Seat">
+                            <label class="form-check-label text-dark" for="addon2">Child Seat</label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Terms -->
+    <!-- <div class="col-lg-6 mt-3">
+        <h5>Terms & Conditions</h5>
+        <div class="accordion" id="termsAccordion">
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button"
+                        data-bs-toggle="collapse" data-bs-target="#collapseTerms">View Terms</button>
+                </h2>
+                <div id="collapseTerms" class="accordion-collapse collapse">
+                    <div class="accordion-body">
+                        <p>Car must be returned with full fuel tank.</p>
+                        <p>Any damages will be charged separately.</p>
+                        <p>Cancellation within 24 hours is non-refundable.</p>
+                        <p>Driver license is mandatory.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div> -->
+<div class="col-lg-6 mt-3 p-3 rounded">
+
+  <div class="d-flex align-items-center mb-3">
+    <h6 class="mb-0 me-2">📜 Terms & Conditions</h6>
+
+    <div class="dropend">
+      <a href="#" 
+         class="dropdown-toggle view-more-link" 
+         id="viewMoreBtn"
+         data-bs-toggle="dropdown" 
+         aria-expanded="false">
+        <b style="color: #082163;">View More</b>
+      </a>
+
+      <ul class="dropdown-menu terms-menu p-3" aria-labelledby="viewMoreBtn">
+        <li>Waiting charges apply after 15 minutes from booking time at $10 per 15 minutes block for Transfers & Departures</li>
+        <li>Waiting charges apply after 60 minutes from flight landing time at $10 per 15 minutes block for Arrivals</li>
+        <li>A 10% surcharge applies for card payment</li>
+        <li>Additional Stops are charged at $10 per stop</li>
+        <li>An additional charge of $10 is required for Meet & Greet Services</li>
+
+        <div class="d-grid mt-3">
+          <button class="btn btn-sm bg-dark text-white" id="closeTerms">Close</button>
+        </div>
+      </ul>
+    </div>
+  </div>
+
+  <div class="form-check">
+      <input class="form-check-input" type="checkbox" id="agreeCheck" required>
+      <label class="form-check-label" for="agreeCheck">
+          I agree to the Terms & Conditions
+      </label>
+  </div>
+</div>
+
+<style>
+.view-more-link {
+  background: none !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  text-decoration: none !important;
+  cursor: pointer;
+}
+.view-more-link::after { display: none !important; }
+
+/* Terms list style */
+.terms-menu li {
+  list-style: decimal;
+  margin-bottom: 0.5rem;
+  white-space: normal; /* wrap text */
+  padding-left: 1rem;  /* small left padding so not touch edge */
+}
+
+/* Fixed button at bottom */
+.terms-menu .d-grid {
+  position: sticky;
+  bottom: 0;
+  background: white;
+  padding-top: 0.5rem;
+}
+
+/* Desktop view */
+@media (min-width: 992px) {
+  .dropdown-menu.terms-menu {
+    width: 600px !important;
+    left: auto !important;
+    right: 0;
+    padding-left: 2rem;  /* more left padding on desktop */
+    padding-right: 2rem;
+  }
+}
+
+/* Tablet and Mobile view */
+@media (max-width: 991px) {
+  .dropdown-menu.terms-menu {
+    width: 90vw !important;
+    min-width: 0;
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+    padding-left: 1.5rem; /* avoid left edge touch */
+    padding-right: 1.5rem;
+  }
+}
+</style>
+
+<script>
+document.getElementById('closeTerms').addEventListener('click', function(){
+  var bsDropdown = bootstrap.Dropdown.getInstance(document.getElementById('viewMoreBtn'));
+  bsDropdown.hide();
+});
+</script>
+
+
+<style>
+    h6 {
+        font-weight: 600;
+        color: #333;
+    }
+    .btn-sm {
+        padding: 5px 12px;
+        border-radius: 6px;
+    }
+
+.form-check-input {
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+    border: 2px solid #2575fc;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+
+.form-check-input:checked {
+    background-color: #2575fc;
+    border-color: #2575fc;
+    box-shadow: 0 0 6px rgba(37, 117, 252, 0.6);
+}
+
+
+.form-check-label {
+    margin-left: 6px;
+    font-size: 15px;
+    font-weight: 500;
+    color: #333;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+
+.form-check-label:hover {
+    color: #2575fc;
+}
+
+</style>
+
+
+<style>
+    .list-unstyled li {
+        padding: 6px 0;
+        font-size: 15px;
+    }
+    .form-check-label {
+        font-weight: 500;
+        color: #444;
+    }
+    .btn-group .btn {
+        border-radius: 8px;
+    }
+</style>
+
+    <!-- Payment & Submit -->
+    <div class="col-lg-12 mt-3">
+        <div class="row g-4 align-items-center">
+            <!-- Payment Options -->
+            <!-- <div class="col-md-6">
+                <div class="accordion" id="paymentAccordion">
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button"
+                                data-bs-toggle="collapse" data-bs-target="#collapsePayment">
+                                Click Here to See Payment Options
+                            </button>
+                        </h2>
+                        <div id="collapsePayment" class="accordion-collapse collapse">
+                            <div class="accordion-body text-dark">
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio"
+                                        name="payment" id="pay1" value="cash" required>
+                                    <label class="form-check-label" for="pay1">Cash / PayNow Transfer</label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio"
+                                        name="payment" id="pay2" value="stripe">
+                                    <label class="form-check-label" for="pay2">Stripe (Online CreditCard payment)</label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio"
+                                        name="payment" id="pay3" value="creditcard">
+                                    <label class="form-check-label" for="pay3">CreditCard payment on board</label>
+                                </div>
+                                <p class="mt-2 text-primary fw-bold">
+                                    Note: (10% bank surcharge applies for Stripe Payments)
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div> -->
+
+            <div class="payment-container">
+  <h3><b>Payment Options</b></h3>
+  <br>
+  <div class="form-check">
+    <input class="form-check-input" type="radio" name="payment" id="paymentCash" value="Cash" checked>
+    <label class="form-check-label" for="paymentCash">
+      Cash
+    </label>
+  </div>
+  <div class="form-check">
+    <input class="form-check-input" type="radio" name="payment" id="paymentStripe" value="Stripe">
+    <label class="form-check-label" for="paymentStripe">
+      Stripe
+    </label>
+  </div>
+  <div class="form-check">
+    <input class="form-check-input" type="radio" name="payment" id="paymentCredit" value="Credit Card">
+    <label class="form-check-label" for="paymentCredit">
+      Credit Card
+    </label>
+  </div>
+  <br>
+  <p style="font-weight: bold; color:#082163;" class=" mt-2">
+    Note: (10% bank surcharge applies for Stripe Payments)
+  </p>
+</div>
+
+
+            <style>
+                .payment-container
+                {
+                    background: #e9f7ef;
+                    border-radius: 8px;
+                    width: 100%;
+                    max-width: 100%;
+                    padding: 15px;
+                    text-align: left;
+                    margin-top: 15px;
+                }
+
+                .payment-container h3
+                {
+                    color: #2e7d32;
+                    margin: 0;
+                }
+                 @media (max-width: 768px) {
+                 .payment-container {
+                    max-width:100%;
+                font-size:1.2rem;
+                 }
+
+                 .payment-container h3
+                 {
+                    font-size: 1.2rem;
+
+                 }
+
+                }
+            </style>
+
+            <!-- Submit Button -->
+            <div class="col-lg-6 d-flex justify-content-center" style="width: 100%;">
+                <button type="submit" name="continue_booking"
+                    class="btn btn-primary w-100">Continue Booking</button>
+            </div>
+        </div>
+    </div>
+</form>
+
+<!-- Validation Script -->
+<script>
+document.getElementById('booking_form').addEventListener('submit', function (e) {
+    const extraSelected = document.querySelector('input[name="extra_modal"]:checked');
+    if (!extraSelected) {
+        e.preventDefault();
+        alert('Please select if extra $5 charge is applicable.');
+        new bootstrap.Modal(document.getElementById('extraChargeModal')).show();
+    } else {
+        document.getElementById('extra_charge').value = extraSelected.value;
+    }
+
+    const paymentSelected = document.querySelector('input[name="payment"]:checked');
+    if (!paymentSelected) {
+        e.preventDefault();
+        alert('Please select a payment option before continuing.');
+    }
+});
+</script>
+
+                                <!-- <script>
+                                    document.getElementById('booking_form').addEventListener('submit', function (e) {
+                                        const extraSelected = document.querySelector('input[name="extra_modal"]:checked');
+                                        if (!extraSelected) {
+                                            e.preventDefault();
+                                            alert('Please select if extra $5 charge is applicable.');
+                                            new bootstrap.Modal(document.getElementById('extraChargeModal')).show();
+                                        } else {
+                                            document.getElementById('extra_charge').value = extraSelected.value;
+                                        }
+
+                                        const paymentSelected = document.querySelector('input[name="payment"]:checked');
+                                        if (!paymentSelected) {
+                                            e.preventDefault();
+                                            alert('Please select a payment option before continuing.');
+                                        }
+                                    });
+                                </script> -->
+                                <style>
+                                    .form-control:hover {
+                                        border-color: #80bdff;
+                                        /* Example: Bootstrap's primary blue */
+                                        box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+                                        /* Subtle shadow */
+                                        transition: all 0.2s ease-in-out;
+                                        /* Smooth transition */
+                                    }
+                                </style>
+
+                                <style>
+                                    /* Force radio buttons to look like proper circles */
+                                    input[type="radio"].form-check-input {
+                                        appearance: auto !important;
+                                        -webkit-appearance: radio !important;
+                                        -moz-appearance: radio !important;
+                                        border-radius: 50% !important;
+                                    }
+                                </style>
+                                <style>
+                                    .accordion-button::after {
+                                        display: none !important;
+                                        /* default arrow remove */
+                                    }
+                                </style>
+                                <script>
+                                    const radios = document.querySelectorAll('.extra_radio');
+                                    const hiddenInput = document.getElementById('extra_charge_selected');
+                                    const modalCloseBtn = document.getElementById('modalCloseBtn');
+
+                                    radios.forEach(radio => {
+                                        radio.addEventListener('change', () => {
+                                            hiddenInput.value = radio.value; // mark as selected
+                                            // auto close modal if you want
+                                            // bootstrap.Modal.getInstance(document.getElementById('extraChargeModal')).hide();
+                                        });
+                                    });
+
+                                    // Form submit validation
+                                    const form = document.querySelector('form'); // replace with your form selector
+                                    form.addEventListener('submit', function (e) {
+                                        if (hiddenInput.value === '') {
+                                            e.preventDefault();
+                                            alert('Please click "Check & Select" and choose Yes or No.');
+                                            // optionally open modal
+                                            new bootstrap.Modal(document.getElementById('extraChargeModal')).show();
+                                        }
+                                    });
+                                </script>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+            <section aria-label="section" class="pt40 pb40 text-light" style="background-color:#082163;">
+                <div class="wow fadeInRight d-flex">
+                    <div class="de-marquee-list s2">
+                        <div class="d-item">
+                            <span class="d-item-txt text-primary">SUV</span>
+                            <span class="d-item-display">
+                                <i class="d-item-dot"></i>
+                            </span>
+                            <span class="d-item-txt">MUV</span>
+                            <span class="d-item-display">
+                                <i class="d-item-dot"></i>
+                            </span>
+                            <span class="d-item-txt">Minibus</span>
+                            <span class="d-item-display">
+                                <i class="d-item-dot"></i>
+                            </span>
+                            <span class="d-item-txt">WAV</span>
+                            <span class="d-item-display">
+                                <i class="d-item-dot"></i>
+                            </span>
+                            <span class="d-item-txt">Executive-Minibus</span>
+                            <span class="d-item-display">
+                                <i class="d-item-dot"></i>
+                            </span>
+                        </div>
+                    </div>
+                    <style>
+                        .d-item-dot{
+                            background-color: #E0C708 !important;
+                        }
+                    </style>
+                    <div class="de-marquee-list s2">
+                        <div class="d-item">
+                            <span class="d-item-txt">SUV</span>
+                            <span class="d-item-display">
+                                <i class="d-item-dot"></i>
+                            </span>
+                            <span class="d-item-txt">MUV</span>
+                            <span class="d-item-display">
+                                <i class="d-item-dot" ></i>
+                            </span>
+                            <span class="d-item-txt">Minibus</span>
+                            <span class="d-item-display">
+                                <i class="d-item-dot"></i>
+                            </span>
+                            <span class="d-item-txt">WAV</span>
+                            <span class="d-item-display">
+                                <i class="d-item-dot"></i>
+                            </span>
+                            <span class="d-item-txt">Executive-Minibus</span>
+                            <span class="d-item-display">
+                                <i class="d-item-dot"></i>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+        </div>
+        <!-- content close -->
+
+        <a href="#" id="back-to-top"></a>
+
+        <!-- footer begin -->
+        <footer class="text-light">
+            <div class="container">
+                <div class="row g-custom-x">
+                    <div class="col-lg-3">
+                        <div class="widget">
+                            <h5 style="color:#E0C708;">About SingaporeMaxiCabs</h5>
+                            <p>Where quality meets affordability. We understand the importance of a smooth and enjoyable
+                                journey without the burden of excessive costs. That's why we have meticulously crafted
+                                our offerings to provide you with top-notch vehicles at minimum expense.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-3">
+                        <div class="widget">
+                            <h5 style="color:#E0C708;">Contact Info</h5>
+                            <address class="s1">
+                                <span><i class="id-color fa fa-map-marker fa-lg" style="color:#E0C708";></i>45A Campbell Lane Singapore
+                                    209917</span>
+                                <span><i class="id-color fa fa-phone fa-lg" style="color:#E0C708";></i>(+65)88006006</span>
+                                <span><i class="id-color fa fa-envelope-o fa-lg" style="color:#E0C708";></i><a
+                                        href="mailto:booking@singaporemaxicabs.com.sg"></a>booking@singaporemaxicabs.com.sg</a></span>
+                            </address>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-3">
+                        <h5 style="color:#E0C708;">Quick Links</h5>
+                        <div class="row">
+                            <div class="col-lg-6">
+                                <div class="widget">
+                                    <ul>
+                                        <li><a href="#">About</a></li>
+                                        <li><a href="#">Blog</a></li>
+                                        <li><a href="#">Contact</a></li>
+                                        <li><a href="#">Teams & Conditions</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-3">
+                        <div class="widget">
+                            <h5 style="color:#E0C708;">Social Network</h5>
+                            <div class="social-icons">
+                                <a href="#"><i class="fa fa-facebook fa-lg " style="background-color: white;color:#082163"></i></a>
+                                <a href="#"><i class="fa fa-twitter fa-lg"style="background-color: white;color:#082163"></i></a>
+                                <a href="#"><i class="fa fa-instagram fa-lg"style="background-color: white;color:#082163"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <style>
+               .social-icons a i {
+  background-color: white;
+  color: #082163;
+  transition: all 0.3s ease;
+}
+
+.social-icons a i:hover {
+  background-color: #0B2666;
+  color: white;
+}
+
+            </style>
+            <div class="subfooter">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md-12">
+                            <div class="de-flex">
+                                <div class="de-flex-col">
+                                    <a href="index.html"  style="color:#E0C708;">
+                                        Copyright 2024 - SingaporeMaxiCabs
+                                    </a>
+                                </div>
+                                <ul class="menu-simple">
+                                    <li><a href="#">Terms &amp; Conditions</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <!-- footer close -->
+
+    </div>
+
+    <!-- Javascript Files
+    ================================================== -->
+    <script src="js/plugins.js"></script>
+    <script src="js/designesia.js"></script>
+    <script src="js/validation-booking.js"></script>
+    <!-- <style>
+        /* Booking form hover effect */
+        #booking_form_wrap {
+            transition: all 0.3s ease-in-out;
+        }
+
+        #booking_form_wrap:hover {
+            box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.25);
+            transform: translateY(-6px);
+            border: 1px solid #ffce00;
+        }
+    </style> -->
+
+</body>
+<script>
+    function changeCarImage(imgElement) {
+        document.getElementById("mainCarImage").src = imgElement.src;
+    }
+</script>
+
+</html>

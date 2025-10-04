@@ -1,0 +1,1275 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <title>Maxi Cab Booking Online | Singapore Maxi Cabs</title>
+      <link rel="icon" href="images/images-singapore/favicon.ico" type="image/png">
+      <meta content="text/html;charset=utf-8" http-equiv="Content-Type">
+      <meta content="width=device-width, initial-scale=1.0" name="viewport">
+      <meta
+         content="Book Singapore Maxi Cabs online instantly! Affordable 6, 7, and 13-seater maxi cab services for airport transfers, city tours, events & group travel. 24/7 reliable, safe, and comfortable rides at the best prices."
+         name="description">
+      <meta
+         content="Maxi Cab Singapore, Singapore Maxi Cabs, Maxi Cab Booking, Airport Transfer Singapore, 7 Seater Taxi Singapore, 13 Seater Maxi Cab, Group Travel Singapore, City Tour Taxi Singapore, Singapore Airport Shuttle"
+         name="keywords">
+      <meta content="SingaporeMaxiCabs" name="author">
+      <!-- CSS Files
+         ================================================== -->
+      <link href="css/bootstrap.min.css" rel="stylesheet" type="text/css" id="bootstrap">
+      <link href="css/mdb.min.css" rel="stylesheet" type="text/css" id="mdb">
+      <link href="css/plugins.css" rel="stylesheet" type="text/css">
+      <link href="css/style.css" rel="stylesheet" type="text/css">
+      <link href="css/coloring.css" rel="stylesheet" type="text/css">
+      <link rel="stylesheet" href="css/new.css">
+      <!-- color scheme -->
+      <link id="colors" href="css/colors/scheme-01.css" rel="stylesheet" type="text/css">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+   </head>
+   <body onload="initialize()">
+      <div id="wrapper">
+         <!-- page preloader begin -->
+         <div id="de-preloader"></div>
+         <!-- page preloader close -->
+         <!-- header begin -->
+         <header class="transparent scroll-light has-topbar">
+            <div id="topbar" class="topbar-dark text-light">
+               <div class="container">
+                  <div class="topbar-left xs-hide">
+                     <div class="topbar-widget">
+                        <div class="topbar-widget"><a href="#"><i class="fa fa-phone"></i>(+65)88006006</a></div>
+                        <div class="topbar-widget"><a href="#"><i
+                           class="fa fa-envelope"></i>booking@singaporemaxicabs.com.sg</a></div>
+                        <div class="topbar-widget"><a href="#"><i class="fa fa-clock-o"></i>Mon - Fri 12.00 A.M -
+                           12.00 P.M </a>
+                        </div>
+                     </div>
+                  </div>
+                  <div class="topbar-right">
+                     <div class="social-icons">
+                        <a href="#"><i class="fa fa-facebook fa-lg"></i></a>
+                        <a href="#"><i class="fa fa-twitter fa-lg"></i></a>
+                        <a href="#"><i class="fa fa-pinterest fa-lg"></i></a>
+                     </div>
+                  </div>
+                  <div class="clearfix"></div>
+               </div>
+            </div>
+            <div class="container">
+               <div class="row">
+                  <div class="col-md-12">
+                     <div class="de-flex sm-pt10">
+                        <div class="de-flex-col">
+                           <div class="de-flex-col">
+                              <!-- logo begin -->
+                              <div id="logo">
+                                 <a href="index.html">
+                                 <img class="logo-1" src="images/smcs-logo.png" alt=""
+                                    style="width:150px; height:auto;">
+                                 <img class="logo-2" src="images/smcs-logo.png" alt=""
+                                    style="width:150px; height:auto;">
+                                 </a>
+                              </div>
+                              <!-- logo close -->
+                           </div>
+                        </div>
+                        <div class="de-flex-col header-col-mid">
+                           <ul id="mainmenu">
+                              <li><a class="menu-item" href="index.html">Home</a>
+                              </li>
+                              <li><a class="menu-item" href="about.html">About Us</a>
+                              </li>
+                              <li>
+                                 <a class="menu-item" href="#">Our Services</a>
+                                 <ul class="maxi-nav" style="width: 250px;">
+                                    <li><a class="menu-item text-dark" href="bookings.html">6 SEATER TAXI</a></li>
+                                    <li><a class="menu-item text-dark" href="bookings.html">7 SEATER MAXI CAB</a></li>
+                                    <li><a class="menu-item text-dark" href="bookings.html">9 SEATER MAXI CAB/MINIBUS</a>
+                                    </li>
+                                    <li><a class="menu-item text-dark" href="bookings.html">13 SEATER MINIBUS</a></li>
+                                    <li><a class="menu-item text-dark" href="bookings.html">WHEELCHAIR MAXICAB</a></li>
+                                    <li><a class="menu-item text-dark" href="bookings.html">EXECUTIVE MINIBUS</a></li>
+                                 </ul>
+                              </li>
+                              <li><a class="menu-item" href="online-booking.html">Online Booking</a></li>
+                              <li><a class="menu-item" href="privacy-policy.html">Privacy Policy</a></li>
+                              <li><a class="menu-item" href="contact.html">Contact Us</a></li>
+                           </ul>
+                        </div>
+                        <div class="de-flex-col">
+                           <div class="menu_side_area">
+                              <a href="cars_list.html" class="btn-main bg-warning text-dark">Cab List</a>
+                              <span id="menu-btn"></span>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </header>
+         <!-- header close -->
+         <style>
+            /* Tablet view only menu adjustments */
+            @media only screen and (min-width: 768px) and (max-width: 968px) {
+            /* Menu only */
+            #mainmenu {
+            display: none;               /* hide by default */
+            flex-direction: column;
+            position: absolute;          /* overlay below header */
+            top: 80px;                   /* adjust as per header height */
+            left: 0;
+            width: 100%;
+            background: #0b2666;
+            padding: 10px 0;
+            z-index: 10;                 /* behind header content */
+            }
+            header.menu-open #mainmenu {
+            display: flex;
+            }
+            /* Hamburger button only tweaks */
+            #menu-btn {
+            display: inline-block;       /* ensure visible */
+            position: relative;
+            z-index: 20;                 /* above menu */
+            }
+            /* Logo only tweaks */
+            .logo {
+            position: relative;          
+            z-index: 20;                 /* above menu */
+            }
+            }
+         </style>
+         <script>
+            const menuBtn = document.getElementById('menu-btn');
+            const header = document.querySelector('header');
+            
+            menuBtn.addEventListener('click', function() {
+                header.classList.toggle('menu-open'); // toggle menu-open
+            });
+            
+            
+         </script>
+
+        
+
+<style>
+                                    .contact-lead {
+                                    background-color: #fd0000;  /* dark background */
+                                    color: #ffffff;             /* text color */
+                                    border-radius: 5px;      /* optional rounded corners */
+                                    line-height: 1.6;
+                                    padding: 5px;
+                                    width: 200px !important;
+                                    }
+                                 </style>
+
+<style>
+                                       /* Make all form inputs have white text */
+                                       #contact_form input{
+                                       color: #fff;                /* text color */
+                                       background-color: #fff;
+                                       border: 1px solid #ccc;  
+                                       color: #000;   /* optional border */
+                                       }
+                                       #autocomplete_pickup::placeholder {
+                                       color: #000 !important;  /* red color */
+                                       opacity: 1 !important;
+                                       }
+                                       #autocomplete_dropoff::placeholder {
+                                       color: #000 !important; 
+                                       opacity: 1 !important;
+                                       }
+                                       #contact_form input::placeholder {
+                                       color: #ddd;                /* lighter placeholder color */
+                                       }
+                                       #contact_form select {
+                                       background-color: rgb(255, 255, 255);
+                                       color: black;
+                                       }
+                                       #contact_form select option {
+                                       color: #000;                /* dropdown options text */
+                                       }
+                                       /* Ensure container has proper padding on small screens */
+                                       #contact_form .container {
+                                       padding-left: 10px;
+                                       padding-right: 10px;
+                                       }
+                                       /* Make all inputs and selects fully responsive */
+                                       #contact_form .form-control {
+                                       width: 110%;
+                                       max-width: 102%;
+                                       box-sizing: border-box; /* prevents text from overflowing */
+                                       }
+                                       /* Adjust row spacing for very small screens */
+                                       @media (max-width: 320px) {
+                                       #contact_form .row {
+                                       margin-left: 0;
+                                       margin-right: 0;
+                                       }
+                                       #contact_form .col-12, 
+                                       #contact_form .col-12.col-md-6 {
+                                       padding-left: 0;
+                                       padding-right: 0;
+                                       }
+                                       /* Reduce font size slightly so text fits */
+                                       #contact_form .form-control {
+                                       font-size: 11px;
+                                       padding: 2px 6px;
+                                       }
+                                       /* Ensure labels don’t wrap weirdly */
+                                       #contact_form h5 {
+                                       font-size: 14px;
+                                       margin-bottom: 4px;
+                                       }
+                                       }
+
+
+                                       .carousel-indicators [data-bs-target] {
+    background-color: rgba(255, 255, 255, 0.7); /* semi-transparent white */
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+.carousel-indicators .active {
+    background-color: #fff; /* fully white for active */
+}
+
+
+#heroCarousel .carousel-inner {
+    pointer-events: none; /* background ignore click */
+}
+
+#heroCarousel .carousel-indicators {
+    pointer-events: auto; /* indicators clickable */
+}
+
+                                    </style>
+
+         <!-- content begin -->
+         <div class="no-bottom no-top" id="content">
+            <div id="top"></div>
+            <section id="section-hero" aria-label="section" class="jarallax no-top no-bottom" data-jarallax
+               data-speed="0.5">
+
+               <!-- Background Carousel -->
+<div id="heroCarousel" class="carousel slide carousel-fade position-absolute w-100 h-100" data-bs-ride="carousel" data-bs-interval="2000" style="z-index:0; top:0; left:0;">
+  
+  <!-- Indicators -->
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+
+  <div class="carousel-inner h-100">
+    <div class="carousel-item active h-100">
+      <img src="images/banner/banner1.jpg" class="d-block w-100 h-100" style="object-fit:cover;" alt="Slide 1">
+    </div>
+    <div class="carousel-item h-100">
+      <img src="images/banner/banner2.jpg" class="d-block w-100 h-100" style="object-fit:cover;" alt="Slide 2">
+    </div>
+    <div class="carousel-item h-100">
+      <img src="images/banner/banner3.jpg" class="d-block w-100 h-100" style="object-fit:cover;" alt="Slide 3">
+    </div>
+  </div>
+</div>
+<!-- End Background Carousel -->
+
+               
+               <div class="overlay-bg no-top no-bottom">
+                  <div class="v-center">
+                     <div class="container position-relative z1000">
+                        <div class="spacer-double d-lg-none d-sm-block"></div>
+                        <div class="spacer-double d-lg-none d-sm-block"></div>
+                        <div class="spacer-double d-lg-none d-sm-block"></div>
+                        <div class="row align-items-center">
+                           <div class="row">
+                              <div class="col-lg-6 text-light animate__animated animate__fadeInRight animate__slower">
+                                 <div class="text-start">
+                                
+                                    <h1 class="fw-bold text-Secondary mb-0"
+                                       style="font-size: clamp(22px, 7vw, 52px); line-height: 1.2;">
+                                       SINGAPORE MAXICABS
+                                    </h1>
+                                    
+                                    <h1 class="fw-bold text-warning mt-1 mb-0"
+                                       style="font-size: clamp(20px, 6vw, 46px); line-height: 1.2;">
+                                       Your Preferred Chauffeurs
+                                    </h1>
+                                 </div>
+                                
+                                 <h3 class="fw-semibold mt-3 mb-2"
+                                    style="font-size: clamp(16px, 5vw, 36px); line-height: 1.3; text-align:justify">
+                                    Maxicab Booking Hotline
+                                 </h3>
+                                 
+                                 
+                                 <p class="lead mb-0 contact-lead"
+                                    style="text-align: justify; font-size: clamp(14px, 4vw, 20px); line-height: 1.6; ">
+                                    <b>(+65) 8800 6006</b>
+                                 </p>
+                              </div>
+                              <div class="col-lg-6 text-light mt-4 mt-lg-0">
+                                 <div class="spacer-single sm-hide"></div>
+                                 <div class="p-4 rounded-3 shadow-soft text-light" data-bgcolor="#0b2666">
+                                    
+                                    <form name="contactForm" id="contact_form" method="post">
+                                       <div class="container">
+                                         
+                                          <div class="row g-3 mb-3">
+                                             <div class="col-12">
+                                                <h5 class="text-light">Select Vehicle</h5>
+                                                <div class="input-group">
+                                                   <select name="pickup_plan" id="pickup_plan" class="form-select" required>
+                                                      <option value="">-- Select a Vehicle --</option>
+                                                      <option value="Sedan">6 Seater Taxi</option>
+                                                      <option value="SUV">7 Seater Maxi Cab</option>
+                                                      <option value="Van">9 Seater Maxi Cab</option>
+                                                      <option value="Maxicab">13 Seater Minibus</option>
+                                                   </select>
+                                                   <span>
+                                                      <i class="bi bi-chevron-down"></i>
+                                                   </span>
+                                                </div>
+                                             </div>
+                                          </div>
+                                          <div class="row g-3 mb-3">
+                                             <div class="col-12 col-md-6 mb-3">
+                                                <h5 class="text-light">Quick Pick Up Plan</h5>
+                                                <div class="input-group">
+                                                   <select name="pickup_plan" id="pickup_plan" class="form-select" required>
+                                                      <option value="">-- Select a Plan --</option>
+                                                      <option value="hourly">Hourly Bookings</option>
+                                                      <option value="departure">Departure</option>
+                                                      <option value="airport">Airport Pickup</option>
+                                                   </select>
+                                                   <span >
+                                                      <i class="bi bi-chevron-down"></i>
+                                                   </span>
+                                                </div>
+                                             </div>
+                                             <div class="col-12 col-md-6 mb-3">
+    <h5 class="text-light">Pick Up Location</h5>
+    <input type="text" id="pickup_location" name="pickup_location"
+       placeholder="Enter your pickup location" autocomplete="off" class="form-control">
+</div>
+                                          </div>
+                                         
+                                          <div class="row g-3 mb-3">
+                                             <div class="col-12 col-md-6 mb-3">
+    <h5 class="text-light">Drop Location</h5>
+    <input type="text" id="dropoff_location" name="dropoff_location"
+       placeholder="Enter your dropoff location" autocomplete="off" class="form-control">
+</div>
+                                             <div class="col-12 col-md-6 mb-3">
+                                                <h5 class="text-light">Pick Up Date & Time</h5>
+                                                <input type="datetime-local" id="pickup_datetime" name="pickup_datetime"
+                                                   class="form-control" required>
+                                             </div>
+                                          </div>
+                                    
+                                          <div class="row">
+                                             <div class="col-12 text-center mb-3">
+                                                <button type="submit" class="btn btn-maxi btn-primary btn-lg px-4 text-dark py-2"><b>Book Now</b></button>
+                                             </div>
+                                          </div>
+                                       </div>
+                                    </form>
+                                    
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                        <div class="spacer-double d-lg-none d-sm-block"></div>
+                        <div class="spacer-double d-lg-none d-sm-block"></div>
+                     </div>
+                     <div class="position-absolute d-flex bottom-20">
+                        <div class="de-marquee-list d-marquee-small">
+                           <div class="d-item">
+                              <span class="d-item-txt">Cars</span>
+                              <span class="d-item-display">
+                              <i class="d-item-dot"></i>
+                              </span>
+                              <span class="d-item-txt">SUVs</span>
+                              <span class="d-item-display">
+                              <i class="d-item-dot"></i>
+                              </span>
+                              <span class="d-item-txt">MUVs</span>
+                              <span class="d-item-display">
+                              <i class="d-item-dot"></i>
+                              </span>
+                              <span class="d-item-txt">Minivans</span>
+                              <span class="d-item-display">
+                              <i class="d-item-dot"></i>
+                              </span>
+                              <span class="d-item-txt">Executive Minibus</span>
+                              <span class="d-item-display">
+                              <i class="d-item-dot"></i>
+                              </span>
+                           </div>
+                        </div>
+                        <div class="de-marquee-list d-marquee-small">
+                           <div class="d-item">
+                              <span class="d-item-txt">Cars</span>
+                              <span class="d-item-display">
+                              <i class="d-item-dot"></i>
+                              </span>
+                              <span class="d-item-txt">SUVs</span>
+                              <span class="d-item-display">
+                              <i class="d-item-dot"></i>
+                              </span>
+                              <span class="d-item-txt">MUVs</span>
+                              <span class="d-item-display">
+                              <i class="d-item-dot"></i>
+                              </span>
+                              <span class="d-item-txt">Minivans</span>
+                              <span class="d-item-display">
+                              <i class="d-item-dot"></i>
+                              </span>
+                              <span class="d-item-txt">Executive Minibus</span>
+                              <span class="d-item-display">
+                              <i class="d-item-dot"></i>
+                              </span>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </section>
+            <style>
+                                       .btn-maxi
+                                       {
+                                       background-color: #ffcc00 !important;
+                                       
+                                       }
+                                       .d-item-dot {
+                                          background-color: #ffcc00 !important;
+                                       }
+                                    </style>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            <style>
+               /* Section Heading */
+               .fleet-heading {
+               display: inline-block;
+               padding: 10px 25px;
+               background: #ffffff;
+               border-radius: 30px;
+               font-weight: bold;
+               color: #111111;
+               box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+               }
+               /* Fleet Card Animation */
+               /* Fleet Card Animation */
+               .de-item {
+               transition: transform 0.4s ease, box-shadow 0.4s ease;
+               border-radius: 12px;
+               overflow: hidden;  /* keep image corners clean */
+               background: #fff;
+               }
+               .de-item:hover {
+               /* transform: translateY(-8px) scale(1.03); */
+               box-shadow: 
+               0 6px 18px rgba(0,0,0,0.15),   /* soft black */
+               0 8px 25px rgba(0,0,255,0.35); /* blue glow */
+               z-index: 5; /* make it pop above neighbors */
+               }
+               /* Price List Style */
+               .price-list .row {
+               padding: 8px 0;
+               border-bottom: 1px solid #ddd;
+               }
+               .price-list .row:last-child {
+               border-bottom: none;
+               }
+               .single-taxi-one {
+               transition: transform 0.4s ease, box-shadow 0.4s ease;
+               position: relative;
+               z-index: 1;
+               }
+               .single-taxi-one:hover {
+               transform: translateY(-8px) scale(1.02);
+               box-shadow: 0 8px 25px rgba(0, 0, 255, 0.35) !important; /* stronger blue */
+               }
+            </style>
+            <section id="section-cars" class="pt-5 pb-5">
+               <div class="container">
+                  <div class="row align-items-center">
+                     <div class="col-lg-6 offset-lg-3 text-center">
+                        <h2>Our Vehicle Fleet</h2>
+                        <div class="spacer-20"></div>
+                     </div>
+                     <div class="clearfix"></div>
+                     <div id="items-carousel" class="owl-carousel wow fadeIn">
+                        <div class="col-lg-12">
+                           <div class="de-item mb30">
+                              <div class="d-img">
+                                 <img src="images/6-seater-cab.jpg" alt="6 Seater" class="img-fluid mb-3"
+                                    style="max-height:200px;">
+                              </div>
+                              <div class="d-info text-center p-4"
+                                 style="border:1px solid #eee; border-radius:10px; background:#fff;">
+                                 <!-- Vehicle Image -->
+                                 <!-- Title -->
+                                 <h4 class="mb-3"><b>6 SEATER MAXI CAB</b></h4>
+                                 <div class="price-list mb-3">
+                                    <div class="row">
+                                       <div class="col-8 col-md-9 text-start">Transfer / Departure</div>
+                                       <div class="col-4 col-md-3 text-end"><b>$65</b></div>
+                                    </div>
+                                    <div class="row">
+                                       <div class="col-8 col-md-9 text-start">Airport Transfer</div>
+                                       <div class="col-4 col-md-3 text-end"><b>$75</b></div>
+                                    </div>
+                                    <div class="row">
+                                       <div class="col-8 col-md-9 text-start">Hourly Booking (3 Hours)</div>
+                                       <div class="col-4 col-md-3 text-end"><b>$180</b></div>
+                                    </div>
+                                    <div class="row">
+                                       <div class="col-8 col-md-9 text-start">Hourly Booking (8 Hours)</div>
+                                       <div class="col-4 col-md-3 text-end"><b>$480</b></div>
+                                    </div>
+                                 </div>
+                                 <!-- Book Now Button -->
+                                 <div class="mt-3">
+                                    <a href="bookings.html" class="btn btn-primary px-4 py-2">Book
+                                    Now</a>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                        <div class="col-lg-12">
+                           <div class="de-item mb30">
+                              <div class="d-img">
+                                 <img src="images/7-seater-maxi-cab.jpg" alt="7 Seater"
+                                    class="img-fluid mb-3" style="max-height:200px;">
+                              </div>
+                              <div class="d-info text-center p-4"
+                                 style="border:1px solid #eee; border-radius:10px; background:#fff;">
+                                 <h4 class="mb-3"><b>7 SEATER MAXI CAB</b></h4>
+                                 <div class="price-list mb-3">
+                                    <div class="row">
+                                       <div class="col-8 col-md-9 text-start">Transfer / Departure</div>
+                                       <div class="col-4 col-md-3 text-end"><b>$60</b></div>
+                                    </div>
+                                    <div class="row">
+                                       <div class="col-8 col-md-9 text-start">Airport Transfer</div>
+                                       <div class="col-4 col-md-3 text-end"><b>$70</b></div>
+                                    </div>
+                                    <div class="row">
+                                       <div class="col-8 col-md-9 text-start">Hourly Booking (3 Hours)</div>
+                                       <div class="col-4 col-md-3 text-end"><b>$180</b></div>
+                                    </div>
+                                    <div class="row">
+                                       <div class="col-8 col-md-9 text-start">Hourly Booking (8 Hours)</div>
+                                       <div class="col-4 col-md-3 text-end"><b>$400</b></div>
+                                    </div>
+                                 </div>
+                                 <div class="mt-3">
+                                    <a href="bookings.html" class="btn btn-primary px-4 py-2">Book
+                                    Now</a>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                        <div class="col-lg-12">
+                           <div class="de-item mb30">
+                              <div class="d-img">
+                                 <img src="images/9-seater.jpg" alt="7 Seater"
+                                    class="img-fluid mb-3" style="max-height:200px;">
+                              </div>
+                              <div class="d-info text-center p-4"
+                                 style="border:1px solid #eee; border-radius:10px; background:#fff;">
+                                 <h4 class="mb-3"><b>9 SEATER MAXI CAB</b></h4>
+                                 <div class="price-list mb-3">
+                                    <div class="row">
+                                       <div class="col-8 col-md-9 text-start">Transfer / Departure</div>
+                                       <div class="col-4 col-md-3 text-end"><b>$65</b></div>
+                                    </div>
+                                    <div class="row">
+                                       <div class="col-8 col-md-9 text-start">Airport Transfer</div>
+                                       <div class="col-4 col-md-3 text-end"><b>$75</b></div>
+                                    </div>
+                                    <div class="row">
+                                       <div class="col-8 col-md-9 text-start">Hourly Booking (3 Hours)</div>
+                                       <div class="col-4 col-md-3 text-end"><b>$180</b></div>
+                                    </div>
+                                    <div class="row">
+                                       <div class="col-8 col-md-9 text-start">Hourly Booking (8 Hours)</div>
+                                       <div class="col-4 col-md-3 text-end"><b>$480</b></div>
+                                    </div>
+                                 </div>
+                                 <div class="mt-3">
+                                    <a href="bookings.html" class="btn btn-primary px-4 py-2">Book
+                                    Now</a>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                        <div class="col-lg-12">
+                           <div class="de-item mb30">
+                              <div class="d-img">
+                                 <img src="images/13-seater.jpg" alt="7 Seater"
+                                    class="img-fluid mb-3" style="max-height:200px;">
+                              </div>
+                              <div class="d-info text-center p-4"
+                                 style="border:1px solid #eee; border-radius:10px; background:#fff;">
+                                 <h4 class="mb-3"><b>13 SEATER MAXI CAB</b></h4>
+                                 <div class="price-list mb-3">
+                                    <div class="row">
+                                       <div class="col-8 col-md-9 text-start">Transfer / Departure</div>
+                                       <div class="col-4 col-md-3 text-end"><b>$75</b></div>
+                                    </div>
+                                    <div class="row">
+                                       <div class="col-8 col-md-9 text-start">Airport Transfer</div>
+                                       <div class="col-4 col-md-3 text-end"><b>$85</b></div>
+                                    </div>
+                                    <div class="row">
+                                       <div class="col-8 col-md-9 text-start">Hourly Booking (3 Hours)</div>
+                                       <div class="col-4 col-md-3 text-end"><b>$195</b></div>
+                                    </div>
+                                    <div class="row">
+                                       <div class="col-8 col-md-9 text-start">Hourly Booking (8 Hours)</div>
+                                       <div class="col-4 col-md-3 text-end"><b>$520</b></div>
+                                    </div>
+                                 </div>
+                                 <div class="mt-3">
+                                    <a href="bookings.html" class="btn btn-primary px-4 py-2">Book
+                                    Now</a>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                        <div class="col-lg-12">
+                           <div class="de-item mb30">
+                              <div class="d-img">
+                                 <img src="images/wheelchair.jpg" alt="7 Seater"
+                                    class="img-fluid mb-3" style="max-height:200px;">
+                              </div>
+                              <div class="d-info text-center p-4"
+                                 style="border:1px solid #eee; border-radius:10px; background:#fff;">
+                                 <h4 class="mb-3"><b>WHEELCHAIR MAXI CAB</b></h4>
+                                 <style>
+                                    .price-list .row {
+                                    padding: 8px 0;                 /* vertical spacing inside */
+                                    border-bottom: 1px solid #ddd;  /* mild separator line */
+                                    }
+                                    .price-list .row:last-child {
+                                    border-bottom: none;            /* remove line from last row */
+                                    }
+                                 </style>
+                                 <div class="price-list mb-3">
+                                    <div class="row">
+                                       <div class="col-8 col-md-9 text-start">7/9 Seater Transfer / Departure</div>
+                                       <div class="col-4 col-md-3 text-end"><b>$75/$85</b></div>
+                                    </div>
+                                    <div class="row">
+                                       <div class="col-8 col-md-9 text-start">7/9 Seater Airport Transfer</div>
+                                       <div class="col-4 col-md-3 text-end"><b>$80/$90</b></div>
+                                    </div>
+                                    <div class="row">
+                                       <div class="col-8 col-md-9 text-start">7/9 Seater Hourly Booking (3 Hours)</div>
+                                       <div class="col-4 col-md-3 text-end"><b>$210/$240</b></div>
+                                    </div>
+                                    <div class="row">
+                                       <div class="col-8 col-md-9 text-start">7/9 Seater Hourly Booking (8 Hours)</div>
+                                       <div class="col-4 col-md-3 text-end"><b>$560/$640</b></div>
+                                    </div>
+                                 </div>
+                                 <div class="mt-3">
+                                    <a href="bookings.html" class="btn btn-primary px-4 py-2">Book
+                                    Now</a>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                        <div class="col-lg-12">
+                           <div class="de-item mb30">
+                              <div class="d-img">
+                                 <img src="images/executive-minibus.jpg" alt="7 Seater"
+                                    class="img-fluid mb-3" style="max-height:200px;">
+                              </div>
+                              <div class="d-info text-center p-4"
+                                 style="border:1px solid #eee; border-radius:10px; background:#fff;">
+                                 <h4 class="mb-3"><b>EXECUTIVE MAXI CAB</b></h4>
+                                 <style>
+                                    .price-list .row {
+                                    padding: 8px 0;                 /* vertical spacing inside */
+                                    border-bottom: 1px solid #ddd;  /* mild separator line */
+                                    }
+                                    .price-list .row:last-child {
+                                    border-bottom: none;            /* remove line from last row */
+                                    }
+                                 </style>
+                                 <div class="price-list mb-3">
+                                    <div class="row">
+                                       <div class="col-8 col-md-9 text-start">Transfer / Departure</div>
+                                       <div class="col-4 col-md-3 text-end"><b>$90</b></div>
+                                    </div>
+                                    <div class="row">
+                                       <div class="col-8 col-md-9 text-start">Airport Transfer</div>
+                                       <div class="col-4 col-md-3 text-end"><b>$95</b></div>
+                                    </div>
+                                    <div class="row">
+                                       <div class="col-8 col-md-9 text-start">Hourly Booking (3 Hours)</div>
+                                       <div class="col-4 col-md-3 text-end"><b>$225</b></div>
+                                    </div>
+                                    <div class="row">
+                                       <div class="col-8 col-md-9 text-start">Hourly Booking (8 Hours)</div>
+                                       <div class="col-4 col-md-3 text-end"><b>$680</b></div>
+                                    </div>
+                                 </div>
+                                 <div class="mt-3">
+                                    <a href="bookings.html" class="btn btn-primary px-4 py-2">Book
+                                    Now</a>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </section>
+            <section class="text-light jarallax">
+               <img src="images/background/2.jpg" class="jarallax-img" alt="">
+               <div class="container">
+                  <div class="row text-center">
+                     <div class="col-md-3 col-sm-6 mb-sm-30">
+                        <div class="de_count transparent text-light wow fadeInUp">
+                           <h3 class="timer" data-to="12" data-speed="3000">0</h3>
+                           Total Cabs
+                        </div>
+                     </div>
+                     <div class="col-md-3 col-sm-6 mb-sm-30">
+                        <div class="de_count transparent text-light wow fadeInUp">
+                           <h3 class="timer" data-to="6570" data-speed="3000">0</h3>
+                           Happy Customers
+                        </div>
+                     </div>
+                     <div class="col-md-3 col-sm-6 mb-sm-30">
+                        <div class="de_count transparent text-light wow fadeInUp">
+                           <h3 class="timer" data-to="22" data-speed="3000">0</h3>
+                           Drivers
+                        </div>
+                     </div>
+                     <div class="col-md-3 col-sm-6 mb-sm-30">
+                        <div class="de_count transparent text-light wow fadeInUp">
+                           <h3 class="timer" data-to="388" data-speed="3000">0</h3>
+                           Dates in Business
+                        </div>
+                     </div>
+                  </div>
+                  <div class="spacer-double"></div>
+                  <div class="row g-5">
+                     <div class="col-lg-6 wow fadeInRight">
+                        <h2>We offer customers a wide range of <span class="id-color">commercial cars</span> and
+                           <span class="id-color">luxury cars</span> for any occasion.
+                        </h2>
+                     </div>
+                     <div class="col-lg-6 wow fadeInLeft" style="text-align: justify;">
+                        At our car rental agency, we believe that everyone deserves to experience the pleasure of
+                        driving a reliable and comfortable vehicle, regardless of their budget. We have curated a
+                        diverse fleet of well-maintained cars, ranging from sleek sedans to spacious SUVs, all at
+                        competitive prices. With our streamlined rental process, you can quickly and conveniently
+                        reserve your desired vehicle. Whether you need transportation for a business trip, family
+                        vacation, or simply want to enjoy a weekend getaway, we have flexible rental options to
+                        accommodate your schedule.
+                     </div>
+                  </div>
+               </div>
+            </section>
+            <section aria-label="section">
+               <div class="container">
+                  <div class="row align-items-center">
+                     <div class="col-lg-6 offset-lg-3 text-center">
+                        <h2>Our Features</h2>
+                        <div class="spacer-20"></div>
+                     </div>
+                     <div class="clearfix"></div>
+                     <div class="col-lg-3">
+                        <div class="box-icon s2 p-small mb20 wow fadeInRight" data-wow-delay=".5s">
+                           <i class="fa bg-color fa-trophy"></i>
+                           <div class="d-inner">
+                              <h4>First class services</h4>
+                              Where luxury meets exceptional care, creating unforgettable moments and exceeding
+                              your every expectation.
+                           </div>
+                        </div>
+                        <div class="box-icon s2 p-small mb20 wow fadeInL fadeInRight" data-wow-delay=".75s">
+                           <i class="fa bg-color fa-road"></i>
+                           <div class="d-inner">
+                              <h4>24/7 road assistance</h4>
+                              Reliable support when you need it most, keeping you on the move with confidence and
+                              peace of mind.
+                           </div>
+                        </div>
+                     </div>
+                     <div class="col-lg-6">
+                        <img src="images/smcs_features.png" alt="b b " class="img-fluid wow fadeInUp">
+                     </div>
+                     <div class="col-lg-3">
+                        <div class="box-icon s2 d-invert p-small mb20 wow fadeInL fadeInLeft" data-wow-delay="1s">
+                           <i class="fa bg-color fa-tag"></i>
+                           <div class="d-inner">
+                              <h4>Quality at Minimum Expense</h4>
+                              Unlocking affordable brilliance with elevating quality while minimizing costs for
+                              maximum value.
+                           </div>
+                        </div>
+                        <div class="box-icon s2 d-invert p-small mb20 wow fadeInL fadeInLeft"
+                           data-wow-delay="1.25s">
+                           <i class="fa bg-color fa-map-pin"></i>
+                           <div class="d-inner">
+                              <h4>Free Pick-Up & Drop-Off</h4>
+                              Enjoy free pickup and drop-off services, adding an extra layer of ease to your car
+                              rental experience.
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </section>
+            <!-- 
+               <section id="section-img-with-tab" class="bg-dark text-light">
+                   <div class="container">
+                       <div class="row align-items-center">
+                           <div class="col-lg-5 offset-lg-7">
+               
+                               <h2>Only Quality For Clients</h2>
+                               <div class="spacer-20"></div>
+               
+                               <ul class="nav nav-pills mb-3" id="pills-tab" role="tablist">
+                                   <li class="nav-item" role="presentation">
+                                       <button class="nav-link active" id="pills-home-tab" data-bs-toggle="pill"
+                                           data-bs-target="#pills-home" type="button" role="tab" aria-controls="pills-home"
+                                           aria-selected="true">Luxury</button>
+                                   </li>
+                                   <li class="nav-item" role="presentation">
+                                       <button class="nav-link" id="pills-profile-tab" data-bs-toggle="pill"
+                                           data-bs-target="#pills-profile" type="button" role="tab"
+                                           aria-controls="pills-profile" aria-selected="false">Comfort</button>
+                                   </li>
+                                   <li class="nav-item" role="presentation">
+                                       <button class="nav-link" id="pills-contact-tab" data-bs-toggle="pill"
+                                           data-bs-target="#pills-contact" type="button" role="tab"
+                                           aria-controls="pills-contact" aria-selected="false">Prestige</button>
+                                   </li>
+                               </ul>
+                               <div class="tab-content" id="pills-tabContent">
+                                   <div class="tab-pane fade show active" id="pills-home" role="tabpanel"
+                                       aria-labelledby="pills-home-tab">
+                                       <p>We offer a meticulously curated collection of the most sought-after luxury
+                                           vehicles on the market. We have high-performance SUV cars, the sophistication
+                                           or the versatility of a premium MUV, we have the perfect car to match your
+                                           discerning taste.</p>
+                                   </div>
+                                   <div class="tab-pane fade" id="pills-profile" role="tabpanel"
+                                       aria-labelledby="pills-profile-tab">
+                                       <p>We understand that a comfortable ride can make a world of difference, whether you're embarking 
+                                           on a business trip or enjoying a leisurely vacation. That's why we offer a wide
+                                           range of well-maintained, comfortable cars that cater to your specific needs.
+                                       </p>
+                                   </div>
+                                   <div class="tab-pane fade" id="pills-contact" role="tabpanel"
+                                       aria-labelledby="pills-contact-tab">
+                                       <p>We understand that prestige goes beyond luxury. It's about making a statement,
+                                           embracing sophistication, and indulging in the finer things in life. That's why
+                                           we offer an exclusive selection of prestigious cars that exude elegance, style,
+                                           and status.</p>
+                                   </div>
+                               </div>
+               
+                           </div>
+                       </div>
+                   </div>
+               
+                   <div class="image-container col-md-6 pull-right"
+                       data-bgimage="url(images/images-singapore/banner1.jpg) center"></div>
+               </section> -->
+            
+            <section id="section-news">
+               <div class="container">
+                  <div class="row align-items-center">
+                     <div class="col-lg-6 offset-lg-3 text-center">
+                        <h2>Latest News</h2>
+                        <div class="spacer-20"></div>
+                     </div>
+                     <div class="col-lg-4 mb10">
+                        <div class="bloglist s2 item">
+                           <div class="post-content">
+                              <div class="post-image">
+                                 <div class="date-box">
+                                    <div class="m">10</div>
+                                    <div class="d">MAR</div>
+                                 </div>
+                                 <img alt="" src="images/news/pic-blog-1.jpg" class="lazy">
+                              </div>
+                              <div class="post-text">
+                                 <h4><a href="news-single.html">Enjoy Best Travel Experience<span></span></a>
+                                 </h4>
+                                 <p>Travel in comfort and style with our spacious 6, 7, and 13-seater
+                                    cabs.Perfect for airport transfers, city tours, events, and group
+                                    travel.Reliable rides, affordable rates, and 24/7 service—every time you
+                                    book.
+                                 </p>
+                                 <a class="btn-main" href="news-single.html">Read More</a>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                     <div class="col-lg-4 mb10">
+                        <div class="bloglist s2 item">
+                           <div class="post-content">
+                              <div class="post-image">
+                                 <div class="date-box">
+                                    <div class="m">12</div>
+                                    <div class="d">MAR</div>
+                                 </div>
+                                 <img alt="" src="images/news/pic-blog-2.jpg" class="lazy">
+                              </div>
+                              <div class="post-text">
+                                 <h4><a href="news-single.html">The Future of Car Rent<span></span></a></h4>
+                                 <p>Experience hassle-free bookings, transparent pricing, and on-demand
+                                    rides.From business trips to family outings, travel made smarter and
+                                    easier.Drive into the future of car rental with Singapore Maxi Cabs.
+                                 </p>
+                                 <a class="btn-main" href="news-single-2.html">Read More</a>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                     <div class="col-lg-4 mb10">
+                        <div class="bloglist s2 item">
+                           <div class="post-content">
+                              <div class="post-image">
+                                 <div class="date-box">
+                                    <div class="m">14</div>
+                                    <div class="d">MAR</div>
+                                 </div>
+                                 <img alt="" src="images/news/pic-blog-3.jpg" class="lazy">
+                              </div>
+                              <div class="post-text">
+                                 <h4><a href="news-single.html">Holiday Tips For Backpacker<span></span></a></h4>
+                                 <p>Pack light and carry only essentials to keep your journey stress-free.Use
+                                    rides like maxi cabs to save costs.Stay in budget-friendly hostels or
+                                    guesthouses for local experiences.Plan ahead, but leave room for spontaneous
+                                    adventures..
+                                 </p>
+                                 <a class="btn-main" href="news-single-3.html">Read More</a>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </section>
+            <section id="section-testimonials" class="py-5">
+               <div class="container-fluid">
+                  <div class="row g-4 p-2 align-items-stretch text-center text-md-start">
+                     <!-- Testimonial 1 -->
+                     <div class="col-md-4">
+                        <div class="testimonial-card h-100 p-4 rounded">
+                           <div class="d-quote mb-3"><i class="fa fa-quote-right fa-2x text-warning"></i></div>
+                           <h4 class="mb-3" style="color: #0b2666;">Excellent Service! Car Rent Service!</h4>
+                           <blockquote class="mb-3">
+                              I have been using Maxicabs for my Car Rental needs for over 5 years now. I have
+                              never
+                              had any problems with their service. Their customer support is always responsive and
+                              helpful.
+                           </blockquote>
+                           <div class="stars mb-3">
+                              <i class="fa fa-star text-warning"></i>
+                              <i class="fa fa-star text-warning"></i>
+                              <i class="fa fa-star text-warning"></i>
+                              <i class="fa fa-star text-warning"></i>
+                              <i class="fa fa-star-half-alt text-warning"></i>
+                           </div>
+                           <span class="by">- Stepanie Hutchkiss</span>
+                        </div>
+                     </div>
+                     <!-- Testimonial 2 -->
+                     <div class="col-md-4">
+                        <div class="testimonial-card h-100 p-4 rounded">
+                           <div class="d-quote mb-3"><i class="fa fa-quote-right fa-2x text-warning"></i></div>
+                           <h4 class="mb-3" style="color: #0b2666;">Great Experience Every Time!</h4>
+                           <blockquote class="mb-3">
+                              We have been using Maxicabs for our trips for several years now and have always been
+                              happy with their service. Their customer support is excellent and they are always
+                              available to help.
+                           </blockquote>
+                           <div class="stars mb-3">
+                              <i class="fa fa-star text-warning"></i>
+                              <i class="fa fa-star text-warning"></i>
+                              <i class="fa fa-star text-warning"></i>
+                              <i class="fa fa-star text-warning"></i>
+                              <i class="fa fa-star text-warning"></i>
+                           </div>
+                           <span class="by">- Jovan Reels</span>
+                        </div>
+                     </div>
+                     <!-- Testimonial 3 -->
+                     <div class="col-md-4">
+                        <div class="testimonial-card h-100 p-4 rounded">
+                           <div class="d-quote mb-3"><i class="fa fa-quote-right fa-2x text-warning"></i></div>
+                           <h4 class="mb-3" style="color: #0b2666;">Trusted & Reliable!</h4>
+                           <blockquote class="mb-3">
+                              Endorsed by industry experts, Maxicabs is the Car Rental solution you can trust.
+                              With
+                              years of experience, they provide fast, reliable and secure services.
+                           </blockquote>
+                           <div class="stars mb-3">
+                              <i class="fa fa-star text-warning"></i>
+                              <i class="fa fa-star text-warning"></i>
+                              <i class="fa fa-star text-warning"></i>
+                              <i class="fa fa-star text-warning"></i>
+                              <i class="fa fa-star text-warning"></i>
+                           </div>
+                           <span class="by">- Kanesha Keyton</span>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </section>
+            <section id="section-faq">
+               <div class="container">
+                  <div class="row">
+                     <div class="col text-center">
+                        <h2>Have Any Questions?</h2>
+                        <div class="spacer-20"></div>
+                     </div>
+                  </div>
+                  <div class="row g-custom-x">
+                     <div class="col-md-6 wow fadeInUp">
+                        <div class="accordion secondary">
+                           <div class="accordion-section">
+                              <div class="accordion-section-title" data-tab="#accordion-1">
+                                 What services does Singapore Maxi Cabs offer?
+                              </div>
+                              <div class="accordion-section-content" id="accordion-1">
+                                 <p>Singapore Maxi Cabs provides a wide variety of transport options including
+                                    maxi cab booking, minibus services, wheelchair-accessible cabs, and airport
+                                    transfers at affordable rates.
+                                 </p>
+                              </div>
+                              <div class="accordion-section-title" data-tab="#accordion-2">
+                                 Can I book a wheelchair-accessible cab?
+                              </div>
+                              <div class="accordion-section-content" id="accordion-2">
+                                 <p>Yes, wheelchair-accessible maxi cabs are available to ensure a safe and
+                                    comfortable journey for passengers with mobility needs..
+                                 </p>
+                              </div>
+                              <div class="accordion-section-title" data-tab="#accordion-3">
+                                 What payment methods are accepted?
+                              </div>
+                              <div class="accordion-section-content" id="accordion-3">
+                                 <p> Cash,CashCredit cards (onboard terminals—10% bank surcharge),Online payments
+                                    via Stripe, PayNow or bank transfer
+                                 </p>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                     <div class="col-md-6 wow fadeInUp">
+                        <div class="accordion secondary">
+                           <div class="accordion-section">
+                              <div class="accordion-section-title" data-tab="#accordion-b-4">
+                                 How do I make a booking?
+                              </div>
+                              <div class="accordion-section-content" id="accordion-b-4">
+                                 <p>You can book via: Online booking portal, 24/7 booking hotline: +65 8800 6006,
+                                    WhatsApp or email as alternatives when available.
+                                 </p>
+                              </div>
+                              <div class="accordion-section-title" data-tab="#accordion-b-5">
+                                 Can I cancel or modify my reservation?
+                              </div>
+                              <div class="accordion-section-content" id="accordion-b-5">
+                                 <p>Modifications such as change of time, date, or pickup location are allowed,
+                                    subject to vehicle availability.For urgent changes, it’s best to contact the
+                                    24/7 hotline at +65 8800 6006 or WhatsApp support.
+                                 </p>
+                              </div>
+                              <div class="accordion-section-title" data-tab="#accordion-b-6">
+                                 Is it possible to extend my rental period?
+                              </div>
+                              <div class="accordion-section-content" id="accordion-b-6">
+                                 <p>AYes, it is possible to extend your rental period. Additional charges will
+                                    apply per hour depending on the type of vehicle booked. To confirm an
+                                    extension, please contact our 24/7 hotline at +65 8800 6006 or via WhatsApp.
+                                    Extensions are subject to vehicle availability
+                                 </p>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </section>
+            <section id="section-call-to-action" class="pt60 pb60" style="background:#fff;">
+               <div class="container">
+                  <div class="row text-center">
+                     <h1>Reach us</h1>
+                     <div class="spacer-20"></div>
+                     <div class="spacer-20"></div>
+                     <!-- Phone -->
+                     <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="d-flex flex-column align-items-center">
+                           <div style="width:80px; height:80px; border-radius:50%; background:#ffcc00; display:flex; align-items:center; justify-content:center; margin-bottom:15px;">
+                              <i class="fa fa-phone" style="font-size:28px; color:#000;"></i>
+                           </div>
+                           <p style="margin:0;">Call our 24 Hours Maxi Cab &amp; Minibus Booking</p>
+                           <p><a style="font-weight:600; color:#002066; margin:0;" href="tel:+6583336006" target="_blank">+65 8333 6006</a></p>
+                        </div>
+                     </div>
+                     <!-- WhatsApp -->
+                     <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="d-flex flex-column align-items-center">
+                           <div style="width:80px; height:80px; border-radius:50%; background:#ffcc00; display:flex; align-items:center; justify-content:center; margin-bottom:15px;">
+                              <i class="fa fa-whatsapp" style="font-size:32px; color:#000;"></i>
+                           </div>
+                           <p style="margin:0;">Send us a WhatsApp Enquiry</p>
+                           <p ><a style="font-weight:600; color:#002066 !important; text-decoration: none; margin:0;" href="https://wa.me/+6588006006" target="_blank">  +65 8800 6006</a></p>
+                        </div>
+                     </div>
+                     <!-- Email -->
+                     <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="d-flex flex-column align-items-center">
+                           <div style="width:80px; height:80px; border-radius:50%; background:#ffcc00; display:flex; align-items:center; justify-content:center; margin-bottom:15px;">
+                              <i class="fa fa-envelope" style="font-size:28px; color:#000;"></i>
+                           </div>
+                           <p style="margin:0;">Drop us an email enquiry at</p>
+                           <p><a  style="font-weight:600; color:#002066; margin:0;" href="mailto:booking@bookamaxicab.com.sg" target="_blank">booking@bookamaxicab.com.sg</a></p>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </section>
+         </div>
+         <!-- content close -->
+         <a href="#" id="back-to-top"></a>
+         <!-- footer begin -->
+         <footer class="text-light">
+            <div class="container">
+               <div class="row g-custom-x">
+                  <div class="col-lg-3">
+                     <div class="widget">
+                        <h5 style="color:#E0C708;">About SingaporeMaxiCabs</h5>
+                        <p>Where quality meets affordability. We understand the importance of a smooth and enjoyable
+                           journey without the burden of excessive costs. That's why we have meticulously crafted
+                           our offerings to provide you with top-notch vehicles at minimum expense.
+                        </p>
+                     </div>
+                  </div>
+                  <div class="col-lg-3">
+                     <div class="widget">
+                        <h5 style="color:#E0C708;">Contact Info</h5>
+                        <address class="s1">
+                           <span><i class="id-color fa fa-map-marker fa-lg" style="color:#E0C708" ;></i>45A
+                           Campbell Lane Singapore
+                           209917</span>
+                           <span><i class="id-color fa fa-phone fa-lg" style="color:#E0C708"
+                              ;></i>(+65)88006006</span>
+                           <span><i class="id-color fa fa-envelope-o fa-lg" style="color:#E0C708" ;></i><a
+                              href="mailto:booking@singaporemaxicabs.com.sg"></a>booking@singaporemaxicabs.com.sg</a></span>
+                        </address>
+                     </div>
+                  </div>
+                  <div class="col-lg-3">
+                     <div class="widget">
+                        <h5 style="color:#E0C708;">Social Network</h5>
+                        <div class="social-icons">
+                           <a href="#"><i class="fa fa-facebook fa-lg "
+                              style="background-color: white;color:#082163"></i></a>
+                           <a href="#"><i class="fa fa-twitter fa-lg"
+                              style="background-color: white;color:#082163"></i></a>
+                           <a href="#"><i class="fa fa-instagram fa-lg"
+                              style="background-color: white;color:#082163"></i></a>
+                        </div>
+                     </div>
+                  </div>
+                  <div class="col-lg-3">
+                     <h5 style="color:#E0C708; font-weight:bold; margin-bottom:10px;">Payment Process:</h5>
+                     <div class="p-2 mb-2" 
+                        style="display: inline-block; 
+                        width: fit-content; 
+                        border-radius: 5px; 
+                        font-size: 14px;
+                        color: #31708f;
+                        background-color: #d9edf7;
+                        border: 1px solid #bce8f1;">
+                        We Accept all major Credit Cards & Payment via Stripe
+                     </div>
+                     <div class="text-center">
+                        <img src="images/stripe-payments.jpg" alt="Secure Payments" style="max-width:100%; height:auto; display:flex;align-items:flex-start">
+                     </div>
+                  </div>
+               </div>
+            </div>
+            <style>
+               .social-icons a i {
+               background-color: white;
+               color: #082163;
+               transition: all 0.3s ease;
+               }
+               .social-icons a i:hover {
+               background-color: #0B2666;
+               color: white;
+               }
+               .maxi-footer{
+               display: flex;
+               align-items: center;
+               text-align: center;
+               justify-content: center;
+               }
+            </style>
+            <div class="subfooter">
+               <div class="container">
+                  <div class="row">
+                     <div class="col-md-12">
+                        <div class="de-flex maxi-footer">
+                           <div class="de-flex-col">
+                              
+                              Copyright 2024 - SingaporeMaxiCabs
+                             
+                           </div>
+                           <ul class="menu-simple">
+                              <li><a href="privacy-policy.html"   style="color:#E0C708;">Privacy Policy</a></li>
+                           </ul>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </footer>
+         <!-- footer close -->
+      </div>
+      <!-- Javascript Files
+         ================================================== -->
+      <script src="js/plugins.js"></script>
+      <script src="js/designesia.js"></script>
+      <script src="js/new.js"></script>
+      <!-- <script
+         src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDgiM7ogCAA2Y5pgSk2KXZfxF5S_1jsptA&amp;libraries=places&amp;callback=initPlaces"
+         async="" defer=""></script>
+         
+         <script src="https://cdn.jsdelivr.net/npm/jarallax@1/dist/jarallax.min.js"></script>
+         <script src="https://cdn.jsdelivr.net/npm/jarallax@1/dist/jarallax-video.min.js"></script> -->
+   </body>
+</html>

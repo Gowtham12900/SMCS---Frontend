@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Free Location Autocomplete (Singapore Only)</title>
+  <style>
+    #locationInput {
+      width: 300px;
+      padding: 8px;
+      font-size: 16px;
+    }
+    #suggestions {
+      border: 1px solid #ccc;
+      max-width: 300px;
+      position: absolute;
+      background: white;
+      z-index: 1000;
+    }
+    #suggestions div {
+      padding: 8px;
+      cursor: pointer;
+    }
+    #suggestions div:hover {
+      background: #f0f0f0;
+    }
+  </style>
+</head>
+<body>
+  <h3>Enter Location (Singapore)</h3>
+  <input type="text" id="locationInput" placeholder="Type a place...">
+  <div id="suggestions"></div>
+
+  <script>
+    const input = document.getElementById("locationInput");
+    const suggestionsBox = document.getElementById("suggestions");
+
+    input.addEventListener("input", async () => {
+      const query = input.value;
+      if (query.length < 3) {
+        suggestionsBox.innerHTML = "";
+        return;
+      }
+
+      const url = `https://nominatim.openstreetmap.org/search?format=json&q=${encodeURIComponent(query)}&countrycodes=SG&addressdetails=1`;
+
+      try {
+        const response = await fetch(url, {
+          headers: { "User-Agent": "LocationAutocompleteApp/1.0" }
+        });
+        const results = await response.json();
+
+        suggestionsBox.innerHTML = "";
+        results.slice(0, 5).forEach(place => {
+          const div = document.createElement("div");
+          div.textContent = place.display_name;
+          div.onclick = () => {
+            input.value = place.display_name;
+            suggestionsBox.innerHTML = "";
+          };
+          suggestionsBox.appendChild(div);
+        });
+      } catch (err) {
+        console.error("Error fetching location:", err);
+      }
+    });
+  </script>
+</body>
+</html>
